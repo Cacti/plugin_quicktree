@@ -64,7 +64,7 @@ function quicktree_can_edit_tree(int $tree_id): bool {
 		return true;
 	}
 
-	$owner = db_fetch_cell_prepared('SELECT user_id FROM graph_tree WHERE id = ?', array($tree_id));
+	$owner = db_fetch_cell_prepared('SELECT user_id FROM graph_tree WHERE id = ?', [$tree_id]);
 
 	return $owner !== false && $owner !== null && (int) $owner === $user_id;
 }
