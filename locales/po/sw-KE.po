@@ -56,6 +56,12 @@ msgid "No Graph was added to QuickTree as no Graph was specified."
 msgstr "Hakuna Grafu iliyoongezwa kwenye QuickTree kwa kuwa hakuna Grafu iliyobainishwa."
 
 #: quicktree.php
+#, fuzzy
+#| msgid "No Graph was added to QuickTree as no Graph was specified."
+msgid "No Graph was added to QuickTree as you do not have access to the specified Graph."
+msgstr "Hakuna Grafu iliyoongezwa kwenye QuickTree kwa kuwa hakuna Grafu iliyobainishwa."
+
+#: quicktree.php
 msgid "Click 'Continue' to Add the following Tree."
 msgstr "Bofya 'Endelea' ili Kuongeza Mti ufuatao."
 
