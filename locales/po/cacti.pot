@@ -56,6 +56,10 @@ msgid "No Graph was added to QuickTree as no Graph was specified."
 msgstr ""
 
 #: quicktree.php
+msgid "No Graph was added to QuickTree as you do not have access to the specified Graph."
+msgstr ""
+
+#: quicktree.php
 msgid "Click 'Continue' to Add the following Tree."
 msgstr ""
 

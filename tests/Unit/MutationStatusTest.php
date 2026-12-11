@@ -16,5 +16,5 @@ it('protects mutation routes with legacy, method-only and token-checking Cacti g
 
 	expect(proc_close($process))->toBe(0)
 		->and($stderr)->toBe('')
-		->and(trim($stdout))->toBe('69 mutation guard cases passed');
+		->and(trim($stdout))->toBe('72 mutation guard cases passed');
 });

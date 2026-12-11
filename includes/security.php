@@ -68,3 +68,28 @@ function quicktree_can_edit_tree(int $tree_id): bool {
 
 	return $owner !== false && $owner !== null && (int) $owner === $user_id;
 }
+
+/**
+ * Authorize a graph before QuickTree queues, lists or saves it.
+ *
+ * @param int $local_graph_id Graph ID.
+ *
+ * @return bool Whether the current user may view this graph.
+ */
+function quicktree_can_view_graph(int $local_graph_id): bool {
+	return $local_graph_id > 0 && is_graph_allowed($local_graph_id);
+}
+
+/**
+ * Drop queued graphs the current user can no longer view, since graph
+ * permissions may have changed after the graph was queued.
+ *
+ * @param array<int,array<string,mixed>> $graphs Queued quicktree_graphs rows.
+ *
+ * @return array<int,array<string,mixed>> The rows the user may still view.
+ */
+function quicktree_filter_allowed_graphs(array $graphs): array {
+	return array_values(array_filter($graphs, function (array $graph): bool {
+		return quicktree_can_view_graph((int) $graph['local_graph_id']);
+	}));
+}

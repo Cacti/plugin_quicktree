@@ -28,14 +28,13 @@ $start          = strpos($source, 'if ($drp_action != null)');
 $end            = strpos($source, 'switch ($action) {', $start);
 $dispatch_guard = substr($source, $start, $end - $start);
 $mutation_cases = [['GET', null, 405], ['POST', null, 403], ['POST', 'invalid', 403], ['POST', 'valid', 200]];
-$remove_cases   = [['GET', null, 200], ['POST', null, 200], ['POST', 'invalid', 200]];
 $routes         = [
 	['add', null, $mutation_cases],
 	['clear', null, $mutation_cases],
 	['save', null, $mutation_cases],
 	['', 3, $mutation_cases],
 	['view', 3, $mutation_cases],
-	['remove', null, $remove_cases],
+	['remove', null, $mutation_cases],
 ];
 $count = 0;
 
@@ -84,7 +83,7 @@ PHP;
 			fclose($pipes[1]);
 			fclose($pipes[2]);
 
-			$uses_core_guard = $host !== 'legacy' && (in_array($route[0], ['add', 'clear', 'save'], true) || $route[1] === 3);
+			$uses_core_guard = $host !== 'legacy' && (in_array($route[0], ['add', 'clear', 'save', 'remove'], true) || $route[1] === 3);
 
 			if (proc_close($process) !== 0 || $stderr !== '' || $result['status'] !== $expected || $result['mutated'] !== ($expected === 200) || $result['core_guard_calls'] !== (int) $uses_core_guard) {
 				throw new RuntimeException('QuickTree mutation guard regression: ' . $stderr);
