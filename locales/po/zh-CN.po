@@ -65,6 +65,11 @@ msgstr "由于未指定图形，因此未将图形添加到 QuickTree。"
 
 #: quicktree.php
 #, fuzzy
+msgid "No Graph was added to QuickTree as you do not have access to the specified Graph."
+msgstr "由于未指定图形，因此未将图形添加到 QuickTree。"
+
+#: quicktree.php
+#, fuzzy
 msgid "Click 'Continue' to Add the following Tree."
 msgstr "点击“继续”即可在这些设备上进行 %s监控"
 
