@@ -59,6 +59,11 @@ msgstr "Κανένα Γράφημα δεν προστέθηκε στο QuickTree
 
 #: quicktree.php
 #, fuzzy
+msgid "No Graph was added to QuickTree as you do not have access to the specified Graph."
+msgstr "Κανένα Γράφημα δεν προστέθηκε στο QuickTree καθώς δεν καθορίστηκε Γράφημα."
+
+#: quicktree.php
+#, fuzzy
 msgid "Click 'Continue' to Add the following Tree."
 msgstr "Κάντε κλικ στο κουμπί \"Συνέχεια\" για παρακολούθηση %s σε αυτές τις συσκευές"
 
