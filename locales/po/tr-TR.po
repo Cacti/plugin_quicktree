@@ -59,6 +59,11 @@ msgstr "Grafik belirtilmediği için QuickTree'ye Grafik eklenmedi."
 
 #: quicktree.php
 #, fuzzy
+msgid "No Graph was added to QuickTree as you do not have access to the specified Graph."
+msgstr "Grafik belirtilmediği için QuickTree'ye Grafik eklenmedi."
+
+#: quicktree.php
+#, fuzzy
 msgid "Click 'Continue' to Add the following Tree."
 msgstr "Bu Cihazlarda %s izlemesi için 'Devam Et'i tıklayın."
 
