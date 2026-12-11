@@ -40,10 +40,26 @@ function addQuickTree(local_graph_id, rra_id) {
 	}});
 }
 
+function removeQuickTree(id, $graph) {
+	const strURL = urlPath + 'plugins/quicktree/quicktree.php';
+
+	$.ajax({type: 'POST', url: strURL, dataType: 'json',
+		data: {action: 'remove', id: id},
+		success: function() {
+			$graph.remove();
+		}});
+}
+
 $(function() {
 	$(document).off('click.quicktreeAdd', '.quicktreeAddLink')
 		.on('click.quicktreeAdd', '.quicktreeAddLink', function(event) {
 			event.preventDefault();
 			addQuickTree($(this).data('local-graph-id'), $(this).data('rra-id'));
+		});
+
+	$(document).off('click.quicktreeRemove', '.quicktreeRemoveLink')
+		.on('click.quicktreeRemove', '.quicktreeRemoveLink', function(event) {
+			event.preventDefault();
+			removeQuickTree($(this).data('id'), $(this).closest('table'));
 		});
 });

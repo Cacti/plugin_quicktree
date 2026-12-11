@@ -213,8 +213,8 @@ function quicktree_graph_buttons($data): void {
 	global $config;
 
 	if (api_user_realm_auth('quicktree.php')) {
-		$local_graph_id = $data[1]['local_graph_id'];
-		$rra_id         = $data[1]['rra'];
+		$local_graph_id = (int) $data[1]['local_graph_id'];
+		$rra_id         = (int) $data[1]['rra'];
 
 		print "<a class='iconLink quicktreeAddLink' data-local-graph-id='$local_graph_id' data-rra-id='$rra_id' title='" . __esc('Add to Quicktree', 'quicktree') . "' href='#'><i class='quicktreeAdd fas fa-plus-circle'></i></a><br>";
 	}

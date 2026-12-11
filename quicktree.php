@@ -56,11 +56,10 @@ $drp_action = get_filter_request_var('drp_action', FILTER_VALIDATE_REGEXP, ['opt
 // ====================================================
 
 if ($drp_action != null) {
-	$action = $code_actions[$drp_action];
+	$action = $code_actions[$drp_action] ?? '';
 }
 
-// remove stays GET until its row links become POST forms.
-if (in_array($action, ['add', 'clear', 'save'], true)) {
+if (in_array($action, ['add', 'clear', 'save', 'remove'], true)) {
 	if (function_exists('csrf_require_post')) {
 		csrf_require_post();
 	} elseif (($_SERVER['REQUEST_METHOD'] ?? 'GET') !== 'POST') {
@@ -79,11 +78,18 @@ if (in_array($action, ['add', 'clear', 'save'], true)) {
 switch ($action) {
 	case 'add':
 		$graph = 0;
+		$rra   = 0;
 
 		if (isset_request_var('graph_id')) {
 			$graph = intval(get_filter_request_var('graph_id'));
 			$rra   = intval(get_filter_request_var('rra_id'));
+		}
 
+		if ($graph > 0 && !quicktree_can_view_graph($graph)) {
+			$message['title']   = __('Graph Not Added to QuickTree', 'quicktree');
+			$message['message'] = __('No Graph was added to QuickTree as you do not have access to the specified Graph.', 'quicktree');
+			$message['level']   = MESSAGE_LEVEL_ERROR;
+		} elseif ($graph > 0) {
 			$title = db_fetch_cell_prepared('SELECT title_cache
 				FROM graph_templates_graph
 				WHERE local_graph_id = ?',
@@ -91,8 +97,11 @@ switch ($action) {
 
 			$exists = db_fetch_cell_prepared('SELECT COUNT(*)
 				FROM quicktree_graphs
-				WHERE local_graph_id = ?',
-				[$graph]);
+				WHERE local_graph_id = ?
+				AND userid = ?',
+				[$graph, $user]);
+
+			$safe_title = html_escape($title);
 
 			if (!$exists) {
 				db_execute_prepared('INSERT INTO quicktree_graphs
@@ -101,11 +110,11 @@ switch ($action) {
 					[$user, $graph, $rra, $title]);
 
 				$message['title']   = __('Graph Added to QuickTree', 'quicktree');
-				$message['message'] = __('Graph %s added to QuickTree.  Goto the QuickTree page to move all Graphs to a new or existing Tree.', $title, 'quicktree');
+				$message['message'] = __('Graph %s added to QuickTree.  Goto the QuickTree page to move all Graphs to a new or existing Tree.', $safe_title, 'quicktree'); // NOSONAR: Cacti's __() is variadic
 				$message['level']   = MESSAGE_LEVEL_INFO;
 			} else {
 				$message['title']   = __('Graph Not Added to QuickTree', 'quicktree');
-				$message['message'] = __('Graph %s was NOT added to QuickTree as it\'s already there waiting to be placed on a Tree.  Goto the QuickTree page to move all Graphs to a new or existing Tree.', $title, 'quicktree');
+				$message['message'] = __('Graph %s was NOT added to QuickTree as it\'s already there waiting to be placed on a Tree.  Goto the QuickTree page to move all Graphs to a new or existing Tree.', $safe_title, 'quicktree'); // NOSONAR: Cacti's __() is variadic
 				$message['level']   = MESSAGE_LEVEL_ERROR;
 			}
 		} else {
@@ -261,10 +270,10 @@ switch ($action) {
 			$branch = '';
 		}
 
-		$graphs = db_fetch_assoc_prepared('SELECT *
+		$graphs = quicktree_filter_allowed_graphs(db_fetch_assoc_prepared('SELECT *
 			FROM quicktree_graphs
 			WHERE userid = ?',
-			[$user]);
+			[$user]));
 
 		if (cacti_sizeof($graphs)) {
 			include_once($config['base_path'] . '/lib/api_tree.php');
@@ -348,7 +357,10 @@ switch ($action) {
 				[$user, $graph]);
 		}
 
-		header('Location: quicktree.php?location=' . $location);
+		header('Content-Type: application/json');
+
+		print json_encode(['status' => 'ok']);
+
 		exit;
 	case 'add_ajax':
 		header('Content-type: text/plain');
@@ -412,12 +424,12 @@ switch ($action) {
 
 		print '<hr>';
 
-		$queryrows = db_fetch_assoc_prepared('SELECT qt.*, gtg.title_cache
+		$queryrows = quicktree_filter_allowed_graphs(db_fetch_assoc_prepared('SELECT qt.*, gtg.title_cache
 			FROM quicktree_graphs AS qt
 			INNER JOIN graph_templates_graph AS gtg
 			ON qt.local_graph_id = gtg.local_graph_id
 			WHERE userid = ?',
-			[$user]);
+			[$user]));
 
 		if (cacti_sizeof($queryrows)) {
 			foreach ($queryrows as $gr) {
@@ -425,7 +437,7 @@ switch ($action) {
 
 				print '<table class="cactiTable"><thead><tr><th class="center">' . $graph_title;
 
-				print '&nbsp;&nbsp;<a class="pic iconLink" href="' . html_escape('quicktree.php?location=' . $location . '&action=remove&id=' . $gr['id'])
+				print '&nbsp;&nbsp;<a class="pic iconLink quicktreeRemoveLink" href="#" data-id="' . (int) $gr['id']
 					. '" title="' . __esc('Remove This Graph From QuickTree', 'quicktree') . '"><i class="quicktreeRemove fas fa-times-circle"></i></a>';
 				print '</th></tr></thead>';
 

@@ -25,6 +25,6 @@ author=The Cacti Group, Howard Jones
 homepage=https://github.com/howardjones/cacti-quicktree
 longname=QuickTree for Cacti
 name=quicktree
-version=2.0
+version=3.0
 email=howie@thingy.com
 url=http://www.network-weathermap.com/versions.php

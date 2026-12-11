@@ -43,7 +43,7 @@ This README describes the `main` source branch.
 
 | Code | Plugin version | Minimum Cacti declared in `INFO` |
 | --- | --- | --- |
-| [Source branch](https://github.com/Cacti/plugin_quicktree/blob/main/INFO) | 2.0 | 1.2.29 |
+| [Source branch](https://github.com/Cacti/plugin_quicktree/blob/main/INFO) | 3.0 | 1.2.29 |
 | [Published v2.0](https://github.com/Cacti/plugin_quicktree/releases/tag/v2.0) | 2.0 | 1.2.17 |
 
 Use the published release’s assets and tagged documentation when installing that
