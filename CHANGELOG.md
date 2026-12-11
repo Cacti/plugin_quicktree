@@ -2,6 +2,7 @@
 
 --- 3.0 ---
 
+* feature: Add an Emerald theme stylesheet (css/emerald.css) that matches the Emerald core theme's www.cacti.net palette
 * security#40: Require a POST request with a valid CSRF token for the add, clear and save actions using Cacti's shared guard with a fallback for older hosts, and send the add request from the graph button as a POST
 * security#41: Authorize the target tree before QuickTree adds items to an existing tree, and hide trees the user cannot edit from the tree selector
 * security#8: Normalize the requested location before building redirect and breadcrumb URLs so a crafted location value is not reflected into the navigation, and make redirects terminate execution
