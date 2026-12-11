@@ -56,6 +56,12 @@ msgid "No Graph was added to QuickTree as no Graph was specified."
 msgstr "Enweghị Eserese etinyere na QuickTree n'ihi na akọwaghị Eserese ọ bụla."
 
 #: quicktree.php
+#, fuzzy
+#| msgid "No Graph was added to QuickTree as no Graph was specified."
+msgid "No Graph was added to QuickTree as you do not have access to the specified Graph."
+msgstr "Enweghị Eserese etinyere na QuickTree n'ihi na akọwaghị Eserese ọ bụla."
+
+#: quicktree.php
 msgid "Click 'Continue' to Add the following Tree."
 msgstr "Pịa 'Gaa n'ihu' iji tinye Osisi na-esote."
 
