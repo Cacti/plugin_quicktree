@@ -59,6 +59,11 @@ msgstr "Er is geen grafiek toegevoegd aan QuickTree omdat er geen grafiek is opg
 
 #: quicktree.php
 #, fuzzy
+msgid "No Graph was added to QuickTree as you do not have access to the specified Graph."
+msgstr "Er is geen grafiek toegevoegd aan QuickTree omdat er geen grafiek is opgegeven."
+
+#: quicktree.php
+#, fuzzy
 msgid "Click 'Continue' to Add the following Tree."
 msgstr "Klik op 'Doorgaan' om %s monitoring op deze Apparaten uit te voeren"
 
