@@ -59,6 +59,11 @@ msgstr "그래프가 지정되지 않았기 때문에 QuickTree에 그래프가 
 
 #: quicktree.php
 #, fuzzy
+msgid "No Graph was added to QuickTree as you do not have access to the specified Graph."
+msgstr "그래프가 지정되지 않았기 때문에 QuickTree에 그래프가 추가되지 않았습니다."
+
+#: quicktree.php
+#, fuzzy
 msgid "Click 'Continue' to Add the following Tree."
 msgstr "이 기기에서  %s을 (를) 모니터링하려면 '계속'을 클릭하십시오."
 
