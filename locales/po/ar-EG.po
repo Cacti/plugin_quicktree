@@ -56,6 +56,12 @@ msgid "No Graph was added to QuickTree as no Graph was specified."
 msgstr "لم تتم إضافة أي رسم بياني إلى QuickTree لأنه لم يتم تحديد أي رسم بياني."
 
 #: quicktree.php
+#, fuzzy
+#| msgid "No Graph was added to QuickTree as no Graph was specified."
+msgid "No Graph was added to QuickTree as you do not have access to the specified Graph."
+msgstr "لم تتم إضافة أي رسم بياني إلى QuickTree لأنه لم يتم تحديد أي رسم بياني."
+
+#: quicktree.php
 msgid "Click 'Continue' to Add the following Tree."
 msgstr "انقر على 'استمرار' لإضافة الشجرة التالية."
 
