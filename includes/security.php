@@ -82,14 +82,33 @@ function quicktree_can_view_graph(int $local_graph_id): bool {
 
 /**
  * Drop queued graphs the current user can no longer view, since graph
- * permissions may have changed after the graph was queued.
+ * permissions may have changed after the graph was queued. All IDs are
+ * authorized in one lookup and the queue order is kept.
  *
  * @param array<int,array<string,mixed>> $graphs Queued quicktree_graphs rows.
  *
  * @return array<int,array<string,mixed>> The rows the user may still view.
  */
 function quicktree_filter_allowed_graphs(array $graphs): array {
-	return array_values(array_filter($graphs, function (array $graph): bool {
-		return quicktree_can_view_graph((int) $graph['local_graph_id']);
+	$ids = [];
+
+	foreach ($graphs as $graph) {
+		$id = (int) $graph['local_graph_id'];
+
+		if ($id > 0) {
+			$ids[$id] = $id;
+		}
+	}
+
+	if (!count($ids)) {
+		return [];
+	}
+
+	$total_rows = 0;
+	$rows       = get_allowed_graphs('gl.id IN (' . implode(',', $ids) . ')', '', '', $total_rows);
+	$allowed    = array_flip(array_map('intval', array_column($rows, 'local_graph_id')));
+
+	return array_values(array_filter($graphs, function (array $graph) use ($allowed): bool {
+		return isset($allowed[(int) $graph['local_graph_id']]);
 	}));
 }
