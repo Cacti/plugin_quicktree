@@ -59,6 +59,11 @@ msgstr "Không có Đồ thị nào được thêm vào QuickTree vì không có
 
 #: quicktree.php
 #, fuzzy
+msgid "No Graph was added to QuickTree as you do not have access to the specified Graph."
+msgstr "Không có Đồ thị nào được thêm vào QuickTree vì không có Đồ thị nào được chỉ định."
+
+#: quicktree.php
+#, fuzzy
 msgid "Click 'Continue' to Add the following Tree."
 msgstr "Nhấp vào 'Tiếp tục' để theo dõi %s trên các Thiết bị này"
 
