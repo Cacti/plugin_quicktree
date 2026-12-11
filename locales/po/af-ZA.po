@@ -56,6 +56,12 @@ msgid "No Graph was added to QuickTree as no Graph was specified."
 msgstr "Geen grafiek is by QuickTree gevoeg nie omdat geen grafiek gespesifiseer is nie."
 
 #: quicktree.php
+#, fuzzy
+#| msgid "No Graph was added to QuickTree as no Graph was specified."
+msgid "No Graph was added to QuickTree as you do not have access to the specified Graph."
+msgstr "Geen grafiek is by QuickTree gevoeg nie omdat geen grafiek gespesifiseer is nie."
+
+#: quicktree.php
 msgid "Click 'Continue' to Add the following Tree."
 msgstr "Klik op 'Gaan voort' om die volgende boom by te voeg."
 
