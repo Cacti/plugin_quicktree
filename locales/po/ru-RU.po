@@ -60,6 +60,11 @@ msgstr "График не был добавлен в QuickTree, так как г
 
 #: quicktree.php
 #, fuzzy
+msgid "No Graph was added to QuickTree as you do not have access to the specified Graph."
+msgstr "График не был добавлен в QuickTree, так как график не был указан."
+
+#: quicktree.php
+#, fuzzy
 msgid "Click 'Continue' to Add the following Tree."
 msgstr "Нажмите кнопку \"Продолжить\", чтобы перейти к %s мониторингу на этих устройствах."
 
