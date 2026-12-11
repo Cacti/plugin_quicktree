@@ -56,6 +56,12 @@ msgid "No Graph was added to QuickTree as no Graph was specified."
 msgstr "Tsy nisy kisary nampiana tao amin'ny QuickTree satria tsy nisy kisary voafaritra."
 
 #: quicktree.php
+#, fuzzy
+#| msgid "No Graph was added to QuickTree as no Graph was specified."
+msgid "No Graph was added to QuickTree as you do not have access to the specified Graph."
+msgstr "Tsy nisy kisary nampiana tao amin'ny QuickTree satria tsy nisy kisary voafaritra."
+
+#: quicktree.php
 msgid "Click 'Continue' to Add the following Tree."
 msgstr "Tsindrio ny 'Tohizo' hanampiana ity Hazo manaraka ity."
 
