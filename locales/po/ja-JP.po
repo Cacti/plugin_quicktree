@@ -59,6 +59,11 @@ msgstr "グラフが指定されていないため、QuickTreeにグラフは追
 
 #: quicktree.php
 #, fuzzy
+msgid "No Graph was added to QuickTree as you do not have access to the specified Graph."
+msgstr "グラフが指定されていないため、QuickTreeにグラフは追加されませんでした。"
+
+#: quicktree.php
+#, fuzzy
 msgid "Click 'Continue' to Add the following Tree."
 msgstr "これらのデバイスで％sモニタリングを継続する"
 
