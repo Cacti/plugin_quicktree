@@ -110,11 +110,11 @@ switch ($action) {
 					[$user, $graph, $rra, $title]);
 
 				$message['title']   = __('Graph Added to QuickTree', 'quicktree');
-				$message['message'] = sprintf(__('Graph %s added to QuickTree.  Goto the QuickTree page to move all Graphs to a new or existing Tree.', 'quicktree'), $safe_title);
+				$message['message'] = __('Graph %s added to QuickTree.  Goto the QuickTree page to move all Graphs to a new or existing Tree.', $safe_title, 'quicktree'); // NOSONAR: Cacti's __() is variadic
 				$message['level']   = MESSAGE_LEVEL_INFO;
 			} else {
 				$message['title']   = __('Graph Not Added to QuickTree', 'quicktree');
-				$message['message'] = sprintf(__('Graph %s was NOT added to QuickTree as it\'s already there waiting to be placed on a Tree.  Goto the QuickTree page to move all Graphs to a new or existing Tree.', 'quicktree'), $safe_title);
+				$message['message'] = __('Graph %s was NOT added to QuickTree as it\'s already there waiting to be placed on a Tree.  Goto the QuickTree page to move all Graphs to a new or existing Tree.', $safe_title, 'quicktree'); // NOSONAR: Cacti's __() is variadic
 				$message['level']   = MESSAGE_LEVEL_ERROR;
 			}
 		} else {
