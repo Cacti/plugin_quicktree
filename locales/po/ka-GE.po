@@ -4,18 +4,7 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 #
 msgid ""
-msgstr ""
-"Project-Id-Version: Cacti\n"
-"Report-Msgid-Bugs-To: developers@cacti.net\n"
-"POT-Creation-Date: 2026-12-13 18:05-0500\n"
-"PO-Revision-Date: 2026-11-27 18:00-0800\n"
-"Last-Translator: The Cacti Group <developers@cacti.net>\n"
-"Language-Team: Georgian <https://translate.cacti.net/projects/cacti/core/ka/>\n"
-"Language: ka-GE\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=n != 1;\n"
+msgstr "Project-Id-Version: Cacti\nReport-Msgid-Bugs-To: developers@cacti.net\nPOT-Creation-Date: 2026-12-13 18:05-0500\nPO-Revision-Date: 2026-12-15 14:18+0000\nLast-Translator: Ekaterine papava <papava.e@gtu.ge>\nLanguage-Team: Georgian <https://translate.cacti.net/projects/cacti/quicktree/ka/>\nLanguage: ka-GE\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=n != 1;\nX-Generator: Weblate 5.11.4\n"
 
 #: quicktree.php
 msgid "Save To New Tree"
@@ -56,10 +45,8 @@ msgid "No Graph was added to QuickTree as no Graph was specified."
 msgstr "QuickTree-ში გრაფიკი არ დაემატა, რადგან არცერთი გრაფიკი არ იყო მითითებული."
 
 #: quicktree.php
-#, fuzzy
-#| msgid "No Graph was added to QuickTree as no Graph was specified."
 msgid "No Graph was added to QuickTree as you do not have access to the specified Graph."
-msgstr "QuickTree-ში გრაფიკი არ დაემატა, რადგან არცერთი გრაფიკი არ იყო მითითებული."
+msgstr "QuickTree-ში გრაფიკი არ დაემატა, რადგან მითითებულ გრაფიკთან წვდომა არ გაქვთ."
 
 #: quicktree.php
 msgid "Click 'Continue' to Add the following Tree."
