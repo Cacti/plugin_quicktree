@@ -14,7 +14,7 @@
     </php>
     <testsuites>
         <testsuite name="Plugin Quicktree">
-            <directory>tests</directory>
+            <directory suffix="_test.php">tests</directory>
         </testsuite>
     </testsuites>
 
