@@ -7,8 +7,7 @@
 
 /*
  * quicktree_can_edit_tree() gates every write into an existing graph tree.
- * The legacy cases run first because the host ownership helper, once
- * defined, cannot be removed from the process.
+ * A fresh PHP process keeps the optional helper out of the fallback tests.
  */
 
 beforeAll(function () {
@@ -71,19 +70,31 @@ it('denies a tree with no owner row', function () {
 	expect(quicktree_can_edit_tree(5))->toBeFalse();
 });
 
-it('defers to the host ownership helper when it exists', function () {
-	if (!function_exists('cacti_authorize_resource')) {
-		function cacti_authorize_resource($user_id, $tree_id, $type) {
-			return $GLOBALS['__test_resource_allowed'];
-		}
-	}
+it('defers to the host ownership helper when it exists', function (bool $allowed) {
+	// Defining the optional helper in the worker would disable the fallback
+	// for every later test in the same process.
+	$probe = <<<'PHP'
+require 'tests/bootstrap-unit.php';
+require 'includes/security.php';
+function is_tree_allowed($tree_id) {
+	return true;
+}
+function cacti_authorize_resource($user_id, $tree_id, $type) {
+	return $GLOBALS['__test_resource_allowed'];
+}
+$_SESSION['sess_user_id'] = 1;
+$GLOBALS['__test_realm_auth'] = false;
+$GLOBALS['__test_resource_allowed'] = (bool) $argv[1];
+quicktree_test_set_db_fetch_cell_prepared_return($GLOBALS['__test_resource_allowed'] ? 2 : 1);
+echo json_encode(quicktree_can_edit_tree(5), JSON_THROW_ON_ERROR);
+PHP;
+	$process = new Symfony\Component\Process\Process([PHP_BINARY, '-r', $probe, (string) (int) $allowed], dirname(__DIR__, 2));
 
-	$GLOBALS['__test_resource_allowed'] = false;
-	expect(quicktree_can_edit_tree(5))->toBeFalse();
-
-	$GLOBALS['__test_resource_allowed'] = true;
-	expect(quicktree_can_edit_tree(5))->toBeTrue();
-});
+	expect(json_decode($process->mustRun()->getOutput(), true, 512, JSON_THROW_ON_ERROR))->toBe($allowed);
+})->with([
+	'helper denies the owner'    => [false],
+	'helper permits a non-owner' => [true],
+]);
 
 afterEach(function () {
 	quicktree_test_set_db_fetch_cell_prepared_return('');

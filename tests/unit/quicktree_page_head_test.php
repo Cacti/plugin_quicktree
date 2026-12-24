@@ -25,11 +25,7 @@ afterEach(function () {
 	$GLOBALS['config']['base_path'] = $GLOBALS['__qt_orig_base'];
 
 	if (!empty($GLOBALS['__qt_tmp_base']) && is_dir($GLOBALS['__qt_tmp_base'])) {
-		@unlink($GLOBALS['__qt_tmp_base'] . '/plugins/quicktree/css/modern.css');
-		@rmdir($GLOBALS['__qt_tmp_base'] . '/plugins/quicktree/css');
-		@rmdir($GLOBALS['__qt_tmp_base'] . '/plugins/quicktree');
-		@rmdir($GLOBALS['__qt_tmp_base'] . '/plugins');
-		@rmdir($GLOBALS['__qt_tmp_base']);
+		quicktree_rmtree($GLOBALS['__qt_tmp_base']);
 	}
 
 	$GLOBALS['__qt_tmp_base'] = null;

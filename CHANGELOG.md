@@ -2,6 +2,7 @@
 
 --- 3.0.1 ---
 
+* issue#77: Restore the four upgrade tests to Pest discovery and isolate the optional ownership helper and temporary files
 * feature#67: Add an Emerald theme stylesheet (css/emerald.css) that matches the Emerald core theme's www.cacti.net palette
 
 --- 3.0 ---

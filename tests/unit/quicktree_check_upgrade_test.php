@@ -1,4 +1,4 @@
-&lt;?php
+<?php
 /*
  +-------------------------------------------------------------------------+
  | Copyright (C) 2004-2026 The Cacti Group                                 |
@@ -17,26 +17,31 @@ beforeAll(function () {
 });
 
 beforeEach(function () {
-	$GLOBALS['__test_db_calls']                     = array();
-	$GLOBALS['__test_registered_hooks']             = array();
-	$GLOBALS['__test_db_fetch_cell_prepared_return'] = '';
-	unset($_SERVER['PHP_SELF']);
+	$this->oldBase = $GLOBALS['config']['base_path'];
+	$this->oldPage = $_SERVER['PHP_SELF'] ?? null;
+	$this->root    = sys_get_temp_dir() . '/quicktree-' . bin2hex(random_bytes(8));
 
-	// Sandbox base_path so the version-drift branch runs
-	// quicktree_prune_files() against a throwaway tree with no
-	// manifest.json (prune no-ops), never the real checkout. The temp tree
-	// carries a copy of the real INFO so plugin_quicktree_version() still matches.
-	$GLOBALS['__quicktree_base_restore'] = $GLOBALS['config']['base_path'];
-	$base = sys_get_temp_dir() . '/quicktree-test-' . uniqid();
-	mkdir($base . '/plugins/quicktree', 0777, true);
-	copy(__DIR__ . '/../../INFO', $base . '/plugins/quicktree/INFO');
-	$GLOBALS['config']['base_path'] = $base;
+	// Upgrades prune plugin files. Only the disposable tree may be modified.
+	mkdir($this->root . '/plugins/quicktree', 0700, true);
+	copy(__DIR__ . '/../../INFO', $this->root . '/plugins/quicktree/INFO');
+	$GLOBALS['config']['base_path']     = $this->root;
+	$GLOBALS['__test_db_calls']         = [];
+	$GLOBALS['__test_registered_hooks'] = [];
+	quicktree_test_set_db_fetch_cell_prepared_return('');
+	unset($_SERVER['PHP_SELF']);
 });
 
 afterEach(function () {
-	if (isset($GLOBALS['__quicktree_base_restore'])) {
-		$GLOBALS['config']['base_path'] = $GLOBALS['__quicktree_base_restore'];
+	$GLOBALS['config']['base_path'] = $this->oldBase;
+
+	if ($this->oldPage === null) {
+		unset($_SERVER['PHP_SELF']);
+	} else {
+		$_SERVER['PHP_SELF'] = $this->oldPage;
 	}
+
+	quicktree_test_set_db_fetch_cell_prepared_return('');
+	quicktree_rmtree($this->root);
 });
 
 it('does nothing when the current page is not in the allowed list', function () {
@@ -44,14 +49,15 @@ it('does nothing when the current page is not in the allowed list', function () 
 
 	quicktree_check_upgrade();
 
-	expect($GLOBALS['__test_db_calls'])->toBeEmpty();
-	expect($GLOBALS['__test_registered_hooks'])->toBeEmpty();
+	expect($GLOBALS['__test_db_calls'])->toBeEmpty()
+		->and($GLOBALS['__test_registered_hooks'])->toBeEmpty();
 });
 
 it('runs the version check when PHP_SELF is not set at all (e.g. CLI)', function () {
 	quicktree_check_upgrade();
 
-	expect($GLOBALS['__test_db_calls'])->not->toBeEmpty();
+	expect($GLOBALS['__test_db_calls'][0]['fn'])->toBe('db_fetch_cell_prepared')
+		->and($GLOBALS['__test_db_calls'][0]['params'])->toBe(['quicktree']);
 });
 
 it('does nothing further when the stored version already matches', function () {
@@ -88,12 +94,14 @@ it('re-enables the page_head hook and updates plugin_config when the version dri
 		return $call['fn'] === 'db_execute_prepared' && stripos($call['sql'], 'UPDATE plugin_config') !== false;
 	}));
 
-	expect($updates)->toHaveCount(1);
-	expect($updates[0]['params'])->toBe(array(
-		plugin_quicktree_version()['version'],
-		plugin_quicktree_version()['longname'],
-		plugin_quicktree_version()['author'],
-		plugin_quicktree_version()['homepage'],
-		plugin_quicktree_version()['name'],
-	));
+	$info = plugin_quicktree_version();
+
+	expect($updates)->toHaveCount(1)
+		->and($updates[0]['params'])->toBe([
+			$info['version'],
+			$info['longname'],
+			$info['author'],
+			$info['homepage'],
+			$info['name'],
+		]);
 });
