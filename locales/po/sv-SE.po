@@ -1,96 +1,71 @@
 msgid ""
-msgstr ""
-"Project-Id-Version: \n"
-"Report-Msgid-Bugs-To: developers@cacti.net\n"
-"POT-Creation-Date: 2026-12-13 18:05-0500\n"
-"PO-Revision-Date: 2022-01-30 21:00-0500\n"
-"Last-Translator: \n"
-"Language-Team: \n"
-"Language: sv_SE\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Poedit 3.0.1\n"
+msgstr "Project-Id-Version: \nReport-Msgid-Bugs-To: developers@cacti.net\nPOT-Creation-Date: 2026-12-13 18:05-0500\nPO-Revision-Date: 2026-12-26 12:11+0000\nLast-Translator: Daniel Nylander <daniel@danielnylander.se>\nLanguage-Team: Swedish <https://translate.cacti.net/projects/cacti/quicktree/sv/>\nLanguage: sv-SE\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=n != 1;\nX-Generator: Weblate 5.11.4\n"
 
 #: quicktree.php
-#, fuzzy
 msgid "Save To New Tree"
 msgstr "Spara till nytt träd"
 
 #: quicktree.php
-#, fuzzy
 msgid "Save To Branch"
-msgstr "Root Branch"
+msgstr "Spara till gren"
 
 #: quicktree.php
-#, fuzzy
 msgid "Clear All Graphs"
 msgstr "Rensa alla grafer"
 
 #: quicktree.php
-#, fuzzy
 msgid "Graph Added to QuickTree"
-msgstr "Graf lagt till i QuickTree"
+msgstr "Graf lagd till i QuickTree"
 
 #: quicktree.php
-#, fuzzy, php-format
+#, php-format
 msgid "Graph %s added to QuickTree.  Goto the QuickTree page to move all Graphs to a new or existing Tree."
 msgstr "Diagram %s har lagts till i QuickTree. Gå till QuickTree-sidan för att flytta alla grafer till ett nytt eller befintligt träd."
 
 #: quicktree.php
-#, fuzzy
 msgid "Graph Not Added to QuickTree"
 msgstr "Grafen har inte lagts till i QuickTree"
 
 #: quicktree.php
-#, fuzzy, php-format
+#, php-format
 msgid "Graph %s was NOT added to QuickTree as it's already there waiting to be placed on a Tree.  Goto the QuickTree page to move all Graphs to a new or existing Tree."
 msgstr "Diagram %s lades INTE till i QuickTree eftersom det redan finns där och väntar på att placeras i ett träd. Gå till QuickTree-sidan för att flytta alla grafer till ett nytt eller befintligt träd."
 
 #: quicktree.php
-#, fuzzy
 msgid "Graph Not Specified.  Not added to QuickTree"
-msgstr "Graf Ej specificerad. Inte lagt till QuickTree"
+msgstr "Graf ej specificerad. Inte lagd till QuickTree"
 
 #: quicktree.php
-#, fuzzy
 msgid "No Graph was added to QuickTree as no Graph was specified."
 msgstr "Ingen graf lades till i QuickTree eftersom ingen graf angavs."
 
 #: quicktree.php
-#, fuzzy
 msgid "No Graph was added to QuickTree as you do not have access to the specified Graph."
-msgstr "Ingen graf lades till i QuickTree eftersom ingen graf angavs."
+msgstr "Ingen graf lades till i QuickTree eftersom du inte har tillgång till den angivna grafen."
 
 #: quicktree.php
-#, fuzzy
 msgid "Click 'Continue' to Add the following Tree."
-msgstr "Klicka på \"Fortsätt\" till %s övervakning på dessa enheter"
+msgstr "Klicka på \"Fortsätt\" för att lägga till följande träd."
 
 #: quicktree.php
-#, fuzzy
 msgid "Tree Name"
-msgstr "Från namn"
+msgstr "Trädnamn"
 
 #: quicktree.php
-#, fuzzy
 msgid "New Tree"
-msgstr "Träd"
+msgstr "Nytt träd"
 
 #: quicktree.php
-#, fuzzy
 msgid "Branch Name"
-msgstr "Gren: %s"
+msgstr "Grennamn"
 
 #: quicktree.php setup.php
-#, fuzzy
 msgid "QuickTree"
-msgstr "Träd"
+msgstr "QuickTree"
 
 #: quicktree.php
-#, fuzzy
 msgid "Add To Branch"
-msgstr "Root Branch"
+msgstr "Lägg till i gren"
 
 #: quicktree.php
 msgid "Cancel"
@@ -101,57 +76,46 @@ msgid "Continue"
 msgstr "Fortsätt"
 
 #: quicktree.php
-#, fuzzy
 msgid "Click 'Continue' to Add the following Tree Branch."
-msgstr "Klicka på \"Fortsätt\" till %s övervakning på dessa enheter"
+msgstr "Klicka på \"Fortsätt\" för att lägga till följande gren i övervakningen på dessa enheter"
 
 #: quicktree.php
-#, fuzzy
 msgid "Add to which Graph Tree?"
 msgstr "Lägg till i vilket grafträd?"
 
 #: quicktree.php
-#, fuzzy
 msgid "QuickTree has Created Tree and/or Branch and added Graphs"
-msgstr "QuickTree har skapat träd och/eller gren och lagt till grafer"
+msgstr "QuickTree har skapat ett träd eller en gren, eller båda, och lagt till grafer"
 
 #: quicktree.php
-#, fuzzy
 msgid "QuickTree has no Graphs Queued"
 msgstr "QuickTree har inga grafer i kö"
 
 #: quicktree.php
-#, fuzzy
 msgid "Information/Directions"
 msgstr "Information/Vägbeskrivning"
 
 #: quicktree.php
-#, fuzzy
 msgid "The Graphs below are Queue to be added to a Cacti Tree.  You may keep them here for as long as you like, or you can perform one of the following actions"
-msgstr "Graferna nedan är en kö som ska läggas till i ett kaktusträd. Du kan behålla dem här så länge du vill, eller så kan du utföra någon av följande åtgärder"
+msgstr "Graferna nedan står i kö för att läggas till i ett Cacti-träd. Du kan behålla dem här så länge du vill eller välja någon av följande åtgärder."
 
 #: quicktree.php
-#, fuzzy
 msgid "Save your selection to a new Graph Tree so you can keep them for later and work on something new."
 msgstr "Spara ditt val i ett nytt grafträd så att du kan behålla dem till senare och arbeta med något nytt."
 
 #: quicktree.php
-#, fuzzy
 msgid "Save your selection as a branch to an existing tree so that they appear in a specific section of an existing tree."
 msgstr "Spara ditt val som en gren till ett befintligt träd så att de visas i en specifik del av ett befintligt träd."
 
 #: quicktree.php
-#, fuzzy
 msgid "Clear all graphs"
 msgstr "Rensa alla grafer"
 
 #: quicktree.php
-#, fuzzy
 msgid "Clear the Graphs on this page from the Graphs Queue so that you have a blank QuickTree ready for new selections"
 msgstr "Rensa graferna på den här sidan från grafkön så att du har ett tomt QuickTree redo för nya val"
 
 #: quicktree.php
-#, fuzzy
 msgid "You can manage the individual graphs that appear here by clicking:"
 msgstr "Du kan hantera de individuella graferna som visas här genom att klicka:"
 
@@ -160,12 +124,11 @@ msgid "Add"
 msgstr "Lägg till"
 
 #: quicktree.php
-#, fuzzy
 msgid "Graph View Page"
 msgstr "Grafvy sida"
 
 #: quicktree.php
-#, fuzzy, php-format
+#, php-format
 msgid "This icon is next to a Graph on the %s tab."
 msgstr "Den här ikonen finns bredvid en graf på fliken %s."
 
@@ -174,7 +137,6 @@ msgid "Delete"
 msgstr "Ta bort"
 
 #: quicktree.php
-#, fuzzy
 msgid "This icon next to the Graphs below to remove them from the QuickTree Queue."
 msgstr "Denna ikon bredvid graferna nedan för att ta bort dem från QuickTree-kön."
 
@@ -183,7 +145,6 @@ msgid "Note:"
 msgstr "Anteckning:"
 
 #: quicktree.php
-#, fuzzy
 msgid "Adding, removing or clearing on this page does not affect any other parts of Cacti (only Creating/Saving does)"
 msgstr "Att lägga till, ta bort eller rensa på den här sidan påverkar inte några andra delar av Cacti (endast Skapa/Spara gör det)"
 
@@ -192,26 +153,22 @@ msgid "Actions"
 msgstr "Åtgärder"
 
 #: quicktree.php
-#, fuzzy
 msgid "Remove This Graph From QuickTree"
 msgstr "Ta bort den här grafen från QuickTree"
 
 #: quicktree.php
-#, fuzzy
 msgid "No Graphs Added Yet"
 msgstr "Inga grafer har lagts till ännu"
 
 #: setup.php
-#, fuzzy
 msgid "QuickTree Management"
-msgstr "QuickTree Tree Management"
+msgstr "QuickTree Management"
 
 #: setup.php
 msgid "Misc"
 msgstr "Övrigt"
 
 #: setup.php
-#, fuzzy
 msgid "Quicktree"
 msgstr "Quicktree"
 
@@ -220,7 +177,6 @@ msgid "Page Style"
 msgstr "Sidutseende"
 
 #: setup.php
-#, fuzzy
 msgid "Where to display the QuickTree page"
 msgstr "Var du kan visa QuickTree-sidan"
 
@@ -229,28 +185,24 @@ msgid "Tab"
 msgstr "Flik"
 
 #: setup.php
-#, fuzzy
 msgid "Console Menu"
 msgstr "Konsolmeny"
 
 #: setup.php
-#, fuzzy
 msgid "Both Tab and Console Menu"
 msgstr "Både flik- och konsolmeny"
 
 #: setup.php
-#, fuzzy
 msgid "Add to Quicktree"
-msgstr "Graf lagt till i QuickTree"
+msgstr "Lägg till i QuickTree"
 
 #: setup.php
 msgid "Management"
 msgstr "Hantering"
 
 #: setup.php
-#, fuzzy
 msgid "QuickTree Trees"
-msgstr "QuickTree träd"
+msgstr "QuickTree-träd"
 
 #, fuzzy
 #~ msgid "Add this graph to QuickTree"
