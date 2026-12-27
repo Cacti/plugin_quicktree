@@ -1,5 +1,5 @@
 msgid ""
-msgstr "Project-Id-Version: \nReport-Msgid-Bugs-To: developers@cacti.net\nPOT-Creation-Date: 2026-12-13 18:05-0500\nPO-Revision-Date: 2026-12-26 12:23+0000\nLast-Translator: Daniel Nylander <daniel@danielnylander.se>\nLanguage-Team: Swedish <https://translate.cacti.net/projects/cacti/quicktree/sv/>\nLanguage: sv-SE\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=n != 1;\nX-Generator: Weblate 5.11.4\n"
+msgstr "Project-Id-Version: \nReport-Msgid-Bugs-To: developers@cacti.net\nPOT-Creation-Date: 2026-12-13 18:05-0500\nPO-Revision-Date: 2026-12-27 13:18+0000\nLast-Translator: Daniel Nylander <daniel@danielnylander.se>\nLanguage-Team: Swedish <https://translate.cacti.net/projects/cacti/quicktree/sv/>\nLanguage: sv-SE\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=n != 1;\nX-Generator: Weblate 5.11.4\n"
 
 #: quicktree.php
 msgid "Save To New Tree"
@@ -77,7 +77,7 @@ msgstr "Fortsätt"
 
 #: quicktree.php
 msgid "Click 'Continue' to Add the following Tree Branch."
-msgstr "Klicka på \"Fortsätt\" för att lägga till följande gren i övervakningen på dessa enheter"
+msgstr "Klicka på \"Fortsätt\" för att lägga till följande trädgren."
 
 #: quicktree.php
 msgid "Add to which Graph Tree?"
@@ -97,7 +97,7 @@ msgstr "Information/Vägbeskrivning"
 
 #: quicktree.php
 msgid "The Graphs below are Queue to be added to a Cacti Tree.  You may keep them here for as long as you like, or you can perform one of the following actions"
-msgstr "Graferna nedan står i kö för att läggas till i ett Cacti-träd. Du kan behålla dem här så länge du vill eller välja någon av följande åtgärder."
+msgstr "Graferna nedan står i kö för att läggas till i ett Cacti-träd. Du kan behålla dem här så länge du vill eller välja någon av följande åtgärder"
 
 #: quicktree.php
 msgid "Save your selection to a new Graph Tree so you can keep them for later and work on something new."
