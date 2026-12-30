@@ -130,7 +130,9 @@ $GLOBALS['__test_db_fetch_cell_prepared_return'] = '';
 if (!function_exists('db_fetch_cell_prepared')) {
 	function db_fetch_cell_prepared($sql, $params = array()) {
 		$GLOBALS['__test_db_calls'][] = array('fn' => 'db_fetch_cell_prepared', 'sql' => $sql, 'params' => $params);
-		return $GLOBALS['__test_db_fetch_cell_prepared_return'];
+		$return = $GLOBALS['__test_db_fetch_cell_prepared_return'];
+
+		return $return instanceof Closure ? $return($sql, $params) : $return;
 	}
 }
 

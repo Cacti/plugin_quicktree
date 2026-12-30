@@ -226,7 +226,6 @@ switch ($action) {
 		exit;
 	case 'save':
 		$new_tree_id = -1;
-		$parent_id   = 0;
 
 		$username = db_fetch_cell_prepared('SELECT username
 			FROM user_auth
@@ -297,36 +296,21 @@ switch ($action) {
 				$save['user_id']       = $_SESSION['sess_user_id'];
 
 				$new_tree_id = sql_save($save, 'graph_tree');
+			}
 
-				if ($branch != '') {
-					$parent_id = api_tree_item_save(0, $new_tree_id, TREE_ITEM_TYPE_HEADER,
-						0, $branch, 0, 0, 0, 1, TREE_ORDERING_INHERIT, false);
-				} else {
-					$parent_id = 0;
+			$added     = quicktree_add_to_tree((int) $new_tree_id, $branch, $graphs);
+			$parent_id = $added['parent_id'];
+
+			if ($added['failed'] > 0) {
+				raise_message('tree_failed', __('QuickTree could not add %d of %d Graphs to the Tree', $added['failed'], cacti_sizeof($graphs), 'quicktree'), MESSAGE_LEVEL_ERROR); // NOSONAR: Cacti's __() is variadic
+
+				if ($added['failed'] === cacti_sizeof($graphs)) {
+					header('Location: ' . $config['url_path'] . 'plugins/quicktree/quicktree.php');
+					exit;
 				}
 			} else {
-				// if an existing tree was picked, create a new heading to
-				// be the parent for all our graphs
-				$parent_id = db_fetch_cell_prepared('SELECT id FROM graph_tree_items
-					WHERE graph_tree_id = ?
-					AND title = ?
-					AND local_graph_id = 0
-					ORDER BY id
-					LIMIT 1',
-					[$new_tree_id, $branch]);
-
-				if (empty($parent_id)) {
-					$parent_id = api_tree_item_save(0, $new_tree_id, TREE_ITEM_TYPE_HEADER,
-						0, $branch, 0, 0, 0, 1, TREE_ORDERING_INHERIT, false);
-				}
+				raise_message('tree_done', __('QuickTree has Created Tree and/or Branch and added Graphs', 'quicktree'), MESSAGE_LEVEL_INFO);
 			}
-
-			foreach ($graphs as $gr) {
-				$tree_item_id = api_tree_item_save(0, $new_tree_id, TREE_ITEM_TYPE_GRAPH,
-					$parent_id, '', $gr['local_graph_id'], $gr['rra_id'], 0, 1, TREE_ORDERING_INHERIT, false);
-			}
-
-			raise_message('tree_done', __('QuickTree has Created Tree and/or Branch and added Graphs', 'quicktree'), MESSAGE_LEVEL_INFO);
 
 			if ($parent_id > 0) {
 				$url = $config['url_path'] . 'graph_view.php?action=tree&node=tbranch-' . $parent_id . '&site_id=-1&host_id=-1&host_template_id=-1&hgd=&hyper=true';
