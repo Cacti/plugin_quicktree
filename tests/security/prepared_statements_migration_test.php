@@ -11,6 +11,7 @@
 describe('prepared DB helper migration in quicktree', function () {
 	$quicktree_contents = file_get_contents(realpath(__DIR__ . '/../../quicktree.php'));
 	$setup_contents     = file_get_contents(realpath(__DIR__ . '/../../setup.php'));
+	$helper_contents    = file_get_contents(realpath(__DIR__ . '/../../includes/helpers.php'));
 
 	it('quicktree.php and setup.php are readable', function () use ($quicktree_contents, $setup_contents) {
 		expect($quicktree_contents)->not->toBeFalse();
@@ -36,12 +37,12 @@ describe('prepared DB helper migration in quicktree', function () {
 		expect(preg_match('/\buserid\s*=\s*\?/', $quicktree_contents))->toBe(1);
 	});
 
-	it('existing-tree branch lookup is parameterized', function () use ($quicktree_contents) {
-		expect(preg_match('/\bdb_fetch_cell_prepared\s*\(/', $quicktree_contents))->toBe(1);
-		expect(preg_match('/\bFROM\s+graph_tree_items\b/i', $quicktree_contents))->toBe(1);
-		expect(preg_match('/\bgraph_tree_id\s*=\s*\?/', $quicktree_contents))->toBe(1);
-		expect(preg_match('/\btitle\s*=\s*\?/', $quicktree_contents))->toBe(1);
-		expect(preg_match('/\bLIMIT\s+1\b/i', $quicktree_contents))->toBe(1);
+	it('existing-tree branch lookup is parameterized', function () use ($helper_contents) {
+		expect(preg_match('/\bdb_fetch_cell_prepared\s*\(/', $helper_contents))->toBe(1);
+		expect(preg_match('/\bFROM\s+graph_tree_items\b/i', $helper_contents))->toBe(1);
+		expect(preg_match('/\bgraph_tree_id\s*=\s*\?/', $helper_contents))->toBe(1);
+		expect(preg_match('/\btitle\s*=\s*\?/', $helper_contents))->toBe(1);
+		expect(preg_match('/\bLIMIT\s+1\b/i', $helper_contents))->toBe(1);
 	});
 
 	it('has no raw db_fetch_assoc calls', function () use ($quicktree_contents) {

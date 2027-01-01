@@ -3,6 +3,8 @@
 --- 3.0.1 ---
 
 * issue#77: Restore the four upgrade tests to Pest discovery and isolate the optional ownership helper and temporary files
+* issue#80: Save graphs to a tree without linking them to an unrelated device; a graph queued from the Graph page got the number of its archive as device, and deleting that device removed the graph from the tree
+* issue#80: Report graphs that could not be added to the tree instead of always showing the success message, and add the graphs at the top of an existing tree when the branch name is empty
 * feature#67: Add an Emerald theme stylesheet (css/emerald.css) that matches the Emerald core theme's www.cacti.net palette
 
 --- 3.0 ---

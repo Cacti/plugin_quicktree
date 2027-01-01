@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: QuickTree 3.0.1\n"
 "Report-Msgid-Bugs-To: developers@cacti.net\n"
-"POT-Creation-Date: 2026-12-13 18:05-0500\n"
+"POT-Creation-Date: 2026-12-29 19:07-0800\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: Howard Jones <howie@thingy.com>>\n"
 "Language-Team: Howard Jones <howie@thingy.com>\n"
@@ -30,16 +30,20 @@ msgid "Clear All Graphs"
 msgstr ""
 
 #: quicktree.php
+msgid "Graph Not Added to QuickTree"
+msgstr ""
+
+#: quicktree.php
+msgid "No Graph was added to QuickTree as you do not have access to the specified Graph."
+msgstr ""
+
+#: quicktree.php
 msgid "Graph Added to QuickTree"
 msgstr ""
 
 #: quicktree.php
 #, php-format
 msgid "Graph %s added to QuickTree.  Goto the QuickTree page to move all Graphs to a new or existing Tree."
-msgstr ""
-
-#: quicktree.php
-msgid "Graph Not Added to QuickTree"
 msgstr ""
 
 #: quicktree.php
@@ -53,10 +57,6 @@ msgstr ""
 
 #: quicktree.php
 msgid "No Graph was added to QuickTree as no Graph was specified."
-msgstr ""
-
-#: quicktree.php
-msgid "No Graph was added to QuickTree as you do not have access to the specified Graph."
 msgstr ""
 
 #: quicktree.php
@@ -97,6 +97,11 @@ msgstr ""
 
 #: quicktree.php
 msgid "Add to which Graph Tree?"
+msgstr ""
+
+#: quicktree.php
+#, php-format
+msgid "QuickTree could not add %d of %d Graphs to the Tree"
 msgstr ""
 
 #: quicktree.php
