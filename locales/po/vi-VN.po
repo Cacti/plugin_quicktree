@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: developers@cacti.net\n"
-"POT-Creation-Date: 2026-12-13 18:05-0500\n"
+"POT-Creation-Date: 2026-12-29 19:07-0800\n"
 "PO-Revision-Date: 2022-01-30 21:01-0500\n"
 "Last-Translator: \n"
 "Language-Team: \n"
@@ -29,6 +29,16 @@ msgstr "Xóa tất cả đồ thị"
 
 #: quicktree.php
 #, fuzzy
+msgid "Graph Not Added to QuickTree"
+msgstr "Biểu đồ không được thêm vào QuickTree"
+
+#: quicktree.php
+#, fuzzy
+msgid "No Graph was added to QuickTree as you do not have access to the specified Graph."
+msgstr "Không có Đồ thị nào được thêm vào QuickTree vì không có Đồ thị nào được chỉ định."
+
+#: quicktree.php
+#, fuzzy
 msgid "Graph Added to QuickTree"
 msgstr "Biểu đồ được thêm vào QuickTree"
 
@@ -36,11 +46,6 @@ msgstr "Biểu đồ được thêm vào QuickTree"
 #, fuzzy, php-format
 msgid "Graph %s added to QuickTree.  Goto the QuickTree page to move all Graphs to a new or existing Tree."
 msgstr "Biểu đồ %s đã được thêm vào QuickTree. Di chuyển trang QuickTree để di chuyển tất cả các Đồ thị sang một Cây mới hoặc hiện có."
-
-#: quicktree.php
-#, fuzzy
-msgid "Graph Not Added to QuickTree"
-msgstr "Biểu đồ không được thêm vào QuickTree"
 
 #: quicktree.php
 #, fuzzy, php-format
@@ -55,11 +60,6 @@ msgstr "Biểu đồ không được chỉ định. Không được thêm vào Q
 #: quicktree.php
 #, fuzzy
 msgid "No Graph was added to QuickTree as no Graph was specified."
-msgstr "Không có Đồ thị nào được thêm vào QuickTree vì không có Đồ thị nào được chỉ định."
-
-#: quicktree.php
-#, fuzzy
-msgid "No Graph was added to QuickTree as you do not have access to the specified Graph."
 msgstr "Không có Đồ thị nào được thêm vào QuickTree vì không có Đồ thị nào được chỉ định."
 
 #: quicktree.php
@@ -108,6 +108,11 @@ msgstr "Nhấp vào 'Tiếp tục' để theo dõi %s trên các Thiết bị n�
 #, fuzzy
 msgid "Add to which Graph Tree?"
 msgstr "Thêm vào Cây đồ thị nào?"
+
+#: quicktree.php
+#, php-format
+msgid "QuickTree could not add %d of %d Graphs to the Tree"
+msgstr ""
 
 #: quicktree.php
 #, fuzzy
