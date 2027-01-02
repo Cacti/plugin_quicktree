@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: developers@cacti.net\n"
-"POT-Creation-Date: 2026-12-13 18:05-0500\n"
+"POT-Creation-Date: 2026-12-29 19:07-0800\n"
 "PO-Revision-Date: 2022-01-30 21:02-0500\n"
 "Last-Translator: Linya Huang <linya0405@gmail.com>\n"
 "Language-Team: Chinese (Traditional) <http://translate.cacti.net/projects/cacti/monitor/zh_Hant/>\n"
@@ -30,6 +30,16 @@ msgstr "清除所有圖表"
 
 #: quicktree.php
 #, fuzzy
+msgid "Graph Not Added to QuickTree"
+msgstr "圖形未添加到 QuickTree"
+
+#: quicktree.php
+#, fuzzy
+msgid "No Graph was added to QuickTree as you do not have access to the specified Graph."
+msgstr "由於未指定圖形，因此未將圖形添加到 QuickTree。"
+
+#: quicktree.php
+#, fuzzy
 msgid "Graph Added to QuickTree"
 msgstr "添加到 QuickTree 的圖表"
 
@@ -37,11 +47,6 @@ msgstr "添加到 QuickTree 的圖表"
 #, fuzzy, php-format
 msgid "Graph %s added to QuickTree.  Goto the QuickTree page to move all Graphs to a new or existing Tree."
 msgstr "圖表 %s 添加到 QuickTree。轉到 QuickTree 頁面以將所有圖表移動到新的或現有的樹中。"
-
-#: quicktree.php
-#, fuzzy
-msgid "Graph Not Added to QuickTree"
-msgstr "圖形未添加到 QuickTree"
 
 #: quicktree.php
 #, fuzzy, php-format
@@ -56,11 +61,6 @@ msgstr "未指定圖表。未添加到 QuickTree"
 #: quicktree.php
 #, fuzzy
 msgid "No Graph was added to QuickTree as no Graph was specified."
-msgstr "由於未指定圖形，因此未將圖形添加到 QuickTree。"
-
-#: quicktree.php
-#, fuzzy
-msgid "No Graph was added to QuickTree as you do not have access to the specified Graph."
 msgstr "由於未指定圖形，因此未將圖形添加到 QuickTree。"
 
 #: quicktree.php
@@ -109,6 +109,11 @@ msgstr "點擊“繼續”以對這些設備進行％s監控"
 #, fuzzy
 msgid "Add to which Graph Tree?"
 msgstr "添加到哪個圖樹？"
+
+#: quicktree.php
+#, php-format
+msgid "QuickTree could not add %d of %d Graphs to the Tree"
+msgstr ""
 
 #: quicktree.php
 #, fuzzy
