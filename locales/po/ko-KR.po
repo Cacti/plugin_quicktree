@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: developers@cacti.net\n"
-"POT-Creation-Date: 2026-12-13 18:05-0500\n"
+"POT-Creation-Date: 2026-12-29 19:07-0800\n"
 "PO-Revision-Date: 2022-01-30 20:57-0500\n"
 "Last-Translator: \n"
 "Language-Team: \n"
@@ -29,6 +29,16 @@ msgstr "모든 그래프 지우기"
 
 #: quicktree.php
 #, fuzzy
+msgid "Graph Not Added to QuickTree"
+msgstr "QuickTree에 그래프가 추가되지 않음"
+
+#: quicktree.php
+#, fuzzy
+msgid "No Graph was added to QuickTree as you do not have access to the specified Graph."
+msgstr "그래프가 지정되지 않았기 때문에 QuickTree에 그래프가 추가되지 않았습니다."
+
+#: quicktree.php
+#, fuzzy
 msgid "Graph Added to QuickTree"
 msgstr "QuickTree에 추가된 그래프"
 
@@ -36,11 +46,6 @@ msgstr "QuickTree에 추가된 그래프"
 #, fuzzy, php-format
 msgid "Graph %s added to QuickTree.  Goto the QuickTree page to move all Graphs to a new or existing Tree."
 msgstr "그래프 %s이(가) QuickTree에 추가되었습니다. 모든 그래프를 새 또는 기존 트리로 이동하려면 QuickTree 페이지로 이동하십시오."
-
-#: quicktree.php
-#, fuzzy
-msgid "Graph Not Added to QuickTree"
-msgstr "QuickTree에 그래프가 추가되지 않음"
 
 #: quicktree.php
 #, fuzzy, php-format
@@ -55,11 +60,6 @@ msgstr "그래프가 지정되지 않았습니다. QuickTree에 추가되지 않
 #: quicktree.php
 #, fuzzy
 msgid "No Graph was added to QuickTree as no Graph was specified."
-msgstr "그래프가 지정되지 않았기 때문에 QuickTree에 그래프가 추가되지 않았습니다."
-
-#: quicktree.php
-#, fuzzy
-msgid "No Graph was added to QuickTree as you do not have access to the specified Graph."
 msgstr "그래프가 지정되지 않았기 때문에 QuickTree에 그래프가 추가되지 않았습니다."
 
 #: quicktree.php
@@ -109,6 +109,11 @@ msgstr "이 기기에서  %s을 (를) 모니터링하려면 '계속'을 클릭�
 #, fuzzy
 msgid "Add to which Graph Tree?"
 msgstr "어떤 그래프 트리에 추가하시겠습니까?"
+
+#: quicktree.php
+#, php-format
+msgid "QuickTree could not add %d of %d Graphs to the Tree"
+msgstr ""
 
 #: quicktree.php
 #, fuzzy
