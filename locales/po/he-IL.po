@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: developers@cacti.net\n"
-"POT-Creation-Date: 2026-12-13 18:05-0500\n"
+"POT-Creation-Date: 2026-12-29 19:07-0800\n"
 "PO-Revision-Date: 2022-01-30 20:56-0500\n"
 "Last-Translator: \n"
 "Language-Team: \n"
@@ -29,6 +29,16 @@ msgstr "נקה את כל הגרפים"
 
 #: quicktree.php
 #, fuzzy
+msgid "Graph Not Added to QuickTree"
+msgstr "גרף לא נוסף ל-QuickTree"
+
+#: quicktree.php
+#, fuzzy
+msgid "No Graph was added to QuickTree as you do not have access to the specified Graph."
+msgstr "לא התווסף גרף ל-QuickTree מכיוון שלא צוין גרף."
+
+#: quicktree.php
+#, fuzzy
 msgid "Graph Added to QuickTree"
 msgstr "גרף נוסף ל-QuickTree"
 
@@ -36,11 +46,6 @@ msgstr "גרף נוסף ל-QuickTree"
 #, fuzzy, php-format
 msgid "Graph %s added to QuickTree.  Goto the QuickTree page to move all Graphs to a new or existing Tree."
 msgstr "גרף %s נוסף ל-QuickTree. עבור לדף QuickTree כדי להעביר את כל הגרפים לעץ חדש או קיים."
-
-#: quicktree.php
-#, fuzzy
-msgid "Graph Not Added to QuickTree"
-msgstr "גרף לא נוסף ל-QuickTree"
 
 #: quicktree.php
 #, fuzzy, php-format
@@ -55,11 +60,6 @@ msgstr "גרף לא צוין. לא נוסף ל-QuickTree"
 #: quicktree.php
 #, fuzzy
 msgid "No Graph was added to QuickTree as no Graph was specified."
-msgstr "לא התווסף גרף ל-QuickTree מכיוון שלא צוין גרף."
-
-#: quicktree.php
-#, fuzzy
-msgid "No Graph was added to QuickTree as you do not have access to the specified Graph."
 msgstr "לא התווסף גרף ל-QuickTree מכיוון שלא צוין גרף."
 
 #: quicktree.php
@@ -109,6 +109,11 @@ msgstr "לחץ על 'המשך' לניטור %s בהתקנים אלה."
 #, fuzzy
 msgid "Add to which Graph Tree?"
 msgstr "הוסף לאיזה עץ גרפים?"
+
+#: quicktree.php
+#, php-format
+msgid "QuickTree could not add %d of %d Graphs to the Tree"
+msgstr ""
 
 #: quicktree.php
 #, fuzzy
