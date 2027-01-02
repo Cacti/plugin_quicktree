@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: developers@cacti.net\n"
-"POT-Creation-Date: 2026-12-13 18:05-0500\n"
+"POT-Creation-Date: 2026-12-29 19:07-0800\n"
 "PO-Revision-Date: 2022-01-30 20:54-0500\n"
 "Last-Translator: \n"
 "Language-Team: \n"
@@ -29,6 +29,16 @@ msgstr "مسح كافة الرسوم البيانية"
 
 #: quicktree.php
 #, fuzzy
+msgid "Graph Not Added to QuickTree"
+msgstr "الرسم البياني غير مضاف إلى QuickTree"
+
+#: quicktree.php
+#, fuzzy
+msgid "No Graph was added to QuickTree as you do not have access to the specified Graph."
+msgstr "لم تتم إضافة رسم بياني إلى QuickTree حيث لم يتم تحديد رسم بياني."
+
+#: quicktree.php
+#, fuzzy
 msgid "Graph Added to QuickTree"
 msgstr "تمت إضافة الرسم البياني إلى QuickTree"
 
@@ -36,11 +46,6 @@ msgstr "تمت إضافة الرسم البياني إلى QuickTree"
 #, fuzzy, php-format
 msgid "Graph %s added to QuickTree.  Goto the QuickTree page to move all Graphs to a new or existing Tree."
 msgstr "تمت إضافة الرسم البياني %s إلى QuickTree. انتقل إلى صفحة QuickTree لنقل جميع الرسوم البيانية إلى شجرة جديدة أو موجودة."
-
-#: quicktree.php
-#, fuzzy
-msgid "Graph Not Added to QuickTree"
-msgstr "الرسم البياني غير مضاف إلى QuickTree"
 
 #: quicktree.php
 #, fuzzy, php-format
@@ -55,11 +60,6 @@ msgstr "الرسم البياني غير محدد. لم يضاف إلى QuickTre
 #: quicktree.php
 #, fuzzy
 msgid "No Graph was added to QuickTree as no Graph was specified."
-msgstr "لم تتم إضافة رسم بياني إلى QuickTree حيث لم يتم تحديد رسم بياني."
-
-#: quicktree.php
-#, fuzzy
-msgid "No Graph was added to QuickTree as you do not have access to the specified Graph."
 msgstr "لم تتم إضافة رسم بياني إلى QuickTree حيث لم يتم تحديد رسم بياني."
 
 #: quicktree.php
@@ -108,6 +108,11 @@ msgstr "انقر فوق \"متابعة\" لمراقبة٪ s على هذه الأ
 #, fuzzy
 msgid "Add to which Graph Tree?"
 msgstr "إضافة إلى أي شجرة رسم بياني؟"
+
+#: quicktree.php
+#, php-format
+msgid "QuickTree could not add %d of %d Graphs to the Tree"
+msgstr ""
 
 #: quicktree.php
 #, fuzzy
