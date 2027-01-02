@@ -4,7 +4,19 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 #
 msgid ""
-msgstr "Project-Id-Version: Cacti\nReport-Msgid-Bugs-To: developers@cacti.net\nPOT-Creation-Date: 2026-12-13 18:05-0500\nPO-Revision-Date: 2026-12-15 14:18+0000\nLast-Translator: Ekaterine papava <papava.e@gtu.ge>\nLanguage-Team: Georgian <https://translate.cacti.net/projects/cacti/quicktree/ka/>\nLanguage: ka-GE\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=n != 1;\nX-Generator: Weblate 5.11.4\n"
+msgstr ""
+"Project-Id-Version: Cacti\n"
+"Report-Msgid-Bugs-To: developers@cacti.net\n"
+"POT-Creation-Date: 2026-12-29 19:07-0800\n"
+"PO-Revision-Date: 2026-12-15 14:18+0000\n"
+"Last-Translator: Ekaterine papava <papava.e@gtu.ge>\n"
+"Language-Team: Georgian <https://translate.cacti.net/projects/cacti/quicktree/ka/>\n"
+"Language: ka-GE\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 5.11.4\n"
 
 #: quicktree.php
 msgid "Save To New Tree"
@@ -19,6 +31,14 @@ msgid "Clear All Graphs"
 msgstr "ყველა გრაფიკის გასუფთავება"
 
 #: quicktree.php
+msgid "Graph Not Added to QuickTree"
+msgstr "გრაფიკი არ დაემატა QuickTree-ში"
+
+#: quicktree.php
+msgid "No Graph was added to QuickTree as you do not have access to the specified Graph."
+msgstr "QuickTree-ში გრაფიკი არ დაემატა, რადგან მითითებულ გრაფიკთან წვდომა არ გაქვთ."
+
+#: quicktree.php
 msgid "Graph Added to QuickTree"
 msgstr "გრაფიკი დაემატა QuickTree-ში"
 
@@ -26,10 +46,6 @@ msgstr "გრაფიკი დაემატა QuickTree-ში"
 #, php-format
 msgid "Graph %s added to QuickTree.  Goto the QuickTree page to move all Graphs to a new or existing Tree."
 msgstr "გრაფიკი %s დაემატა QuickTree-ში. გადადით QuickTree-ის გვერდზე, რათა ყველა გრაფიკი ახალ ან არსებულ ხეში გადაიტანოთ."
-
-#: quicktree.php
-msgid "Graph Not Added to QuickTree"
-msgstr "გრაფიკი არ დაემატა QuickTree-ში"
 
 #: quicktree.php
 #, php-format
@@ -43,10 +59,6 @@ msgstr "გრაფიკი არ არის მითითებული
 #: quicktree.php
 msgid "No Graph was added to QuickTree as no Graph was specified."
 msgstr "QuickTree-ში გრაფიკი არ დაემატა, რადგან არცერთი გრაფიკი არ იყო მითითებული."
-
-#: quicktree.php
-msgid "No Graph was added to QuickTree as you do not have access to the specified Graph."
-msgstr "QuickTree-ში გრაფიკი არ დაემატა, რადგან მითითებულ გრაფიკთან წვდომა არ გაქვთ."
 
 #: quicktree.php
 msgid "Click 'Continue' to Add the following Tree."
@@ -87,6 +99,11 @@ msgstr "დააწკაპუნეთ 'გაგრძელება'-ზ�
 #: quicktree.php
 msgid "Add to which Graph Tree?"
 msgstr "გრაფიკების რომელ ხეს დაემატოს?"
+
+#: quicktree.php
+#, php-format
+msgid "QuickTree could not add %d of %d Graphs to the Tree"
+msgstr ""
 
 #: quicktree.php
 msgid "QuickTree has Created Tree and/or Branch and added Graphs"
