@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: developers@cacti.net\n"
-"POT-Creation-Date: 2026-12-13 18:05-0500\n"
+"POT-Creation-Date: 2026-12-29 19:07-0800\n"
 "PO-Revision-Date: 2022-01-30 20:55-0500\n"
 "Last-Translator: \n"
 "Language-Team: \n"
@@ -29,6 +29,16 @@ msgstr "Изчистване на всички графики"
 
 #: quicktree.php
 #, fuzzy
+msgid "Graph Not Added to QuickTree"
+msgstr "Графиката не е добавена към QuickTree"
+
+#: quicktree.php
+#, fuzzy
+msgid "No Graph was added to QuickTree as you do not have access to the specified Graph."
+msgstr "Не беше добавена графика към QuickTree, тъй като не беше посочена графика."
+
+#: quicktree.php
+#, fuzzy
 msgid "Graph Added to QuickTree"
 msgstr "Графика е добавена към QuickTree"
 
@@ -36,11 +46,6 @@ msgstr "Графика е добавена към QuickTree"
 #, fuzzy, php-format
 msgid "Graph %s added to QuickTree.  Goto the QuickTree page to move all Graphs to a new or existing Tree."
 msgstr "Графа %s е добавена към QuickTree. Отидете на страницата QuickTree, за да преместите всички графики в ново или съществуващо дърво."
-
-#: quicktree.php
-#, fuzzy
-msgid "Graph Not Added to QuickTree"
-msgstr "Графиката не е добавена към QuickTree"
 
 #: quicktree.php
 #, fuzzy, php-format
@@ -55,11 +60,6 @@ msgstr "Графика не е посочена. Не е добавен към Q
 #: quicktree.php
 #, fuzzy
 msgid "No Graph was added to QuickTree as no Graph was specified."
-msgstr "Не беше добавена графика към QuickTree, тъй като не беше посочена графика."
-
-#: quicktree.php
-#, fuzzy
-msgid "No Graph was added to QuickTree as you do not have access to the specified Graph."
 msgstr "Не беше добавена графика към QuickTree, тъй като не беше посочена графика."
 
 #: quicktree.php
@@ -109,6 +109,11 @@ msgstr "Кликнете върху „Продължи“, за да наблю
 #, fuzzy
 msgid "Add to which Graph Tree?"
 msgstr "Добавете към кое графично дърво?"
+
+#: quicktree.php
+#, php-format
+msgid "QuickTree could not add %d of %d Graphs to the Tree"
+msgstr ""
 
 #: quicktree.php
 #, fuzzy
