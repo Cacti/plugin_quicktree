@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: developers@cacti.net\n"
-"POT-Creation-Date: 2026-12-13 18:05-0500\n"
+"POT-Creation-Date: 2026-12-29 19:07-0800\n"
 "PO-Revision-Date: 2022-01-30 20:55-0500\n"
 "Last-Translator: Larry Adams <larryjadams@comcast.net>\n"
 "Language-Team: German <http://translate.cacti.net/projects/cacti/monitor/de-DE/>\n"
@@ -30,6 +30,16 @@ msgstr "Alle Diagramme löschen"
 
 #: quicktree.php
 #, fuzzy
+msgid "Graph Not Added to QuickTree"
+msgstr "Diagramm nicht zu QuickTree hinzugefügt"
+
+#: quicktree.php
+#, fuzzy
+msgid "No Graph was added to QuickTree as you do not have access to the specified Graph."
+msgstr "QuickTree wurde kein Diagramm hinzugefügt, da kein Diagramm angegeben wurde."
+
+#: quicktree.php
+#, fuzzy
 msgid "Graph Added to QuickTree"
 msgstr "Diagramm zu QuickTree hinzugefügt"
 
@@ -37,11 +47,6 @@ msgstr "Diagramm zu QuickTree hinzugefügt"
 #, fuzzy, php-format
 msgid "Graph %s added to QuickTree.  Goto the QuickTree page to move all Graphs to a new or existing Tree."
 msgstr "Grafik %s zu QuickTree hinzugefügt. Wechseln Sie zur QuickTree-Seite, um alle Diagramme in einen neuen oder vorhandenen Baum zu verschieben."
-
-#: quicktree.php
-#, fuzzy
-msgid "Graph Not Added to QuickTree"
-msgstr "Diagramm nicht zu QuickTree hinzugefügt"
 
 #: quicktree.php
 #, fuzzy, php-format
@@ -56,11 +61,6 @@ msgstr "Diagramm nicht angegeben. Nicht zu QuickTree hinzugefügt"
 #: quicktree.php
 #, fuzzy
 msgid "No Graph was added to QuickTree as no Graph was specified."
-msgstr "QuickTree wurde kein Diagramm hinzugefügt, da kein Diagramm angegeben wurde."
-
-#: quicktree.php
-#, fuzzy
-msgid "No Graph was added to QuickTree as you do not have access to the specified Graph."
 msgstr "QuickTree wurde kein Diagramm hinzugefügt, da kein Diagramm angegeben wurde."
 
 #: quicktree.php
@@ -108,6 +108,11 @@ msgstr "Klicken Sie auf'Weiter', um die %s Überwachung auf diesen Geräten durc
 #, fuzzy
 msgid "Add to which Graph Tree?"
 msgstr "Zu welchem Diagrammbaum hinzufügen?"
+
+#: quicktree.php
+#, php-format
+msgid "QuickTree could not add %d of %d Graphs to the Tree"
+msgstr ""
 
 #: quicktree.php
 #, fuzzy
