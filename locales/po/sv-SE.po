@@ -1,5 +1,17 @@
 msgid ""
-msgstr "Project-Id-Version: \nReport-Msgid-Bugs-To: developers@cacti.net\nPOT-Creation-Date: 2026-12-13 18:05-0500\nPO-Revision-Date: 2026-12-27 13:18+0000\nLast-Translator: Daniel Nylander <daniel@danielnylander.se>\nLanguage-Team: Swedish <https://translate.cacti.net/projects/cacti/quicktree/sv/>\nLanguage: sv-SE\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=n != 1;\nX-Generator: Weblate 5.11.4\n"
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: developers@cacti.net\n"
+"POT-Creation-Date: 2026-12-29 19:07-0800\n"
+"PO-Revision-Date: 2026-12-27 13:18+0000\n"
+"Last-Translator: Daniel Nylander <daniel@danielnylander.se>\n"
+"Language-Team: Swedish <https://translate.cacti.net/projects/cacti/quicktree/sv/>\n"
+"Language: sv-SE\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 5.11.4\n"
 
 #: quicktree.php
 msgid "Save To New Tree"
@@ -14,6 +26,14 @@ msgid "Clear All Graphs"
 msgstr "Rensa alla grafer"
 
 #: quicktree.php
+msgid "Graph Not Added to QuickTree"
+msgstr "Grafen har inte lagts till i QuickTree"
+
+#: quicktree.php
+msgid "No Graph was added to QuickTree as you do not have access to the specified Graph."
+msgstr "Ingen graf lades till i QuickTree eftersom du inte har tillgång till den angivna grafen."
+
+#: quicktree.php
 msgid "Graph Added to QuickTree"
 msgstr "Graf lagd till i QuickTree"
 
@@ -21,10 +41,6 @@ msgstr "Graf lagd till i QuickTree"
 #, php-format
 msgid "Graph %s added to QuickTree.  Goto the QuickTree page to move all Graphs to a new or existing Tree."
 msgstr "Diagram %s har lagts till i QuickTree. Gå till QuickTree-sidan för att flytta alla grafer till ett nytt eller befintligt träd."
-
-#: quicktree.php
-msgid "Graph Not Added to QuickTree"
-msgstr "Grafen har inte lagts till i QuickTree"
 
 #: quicktree.php
 #, php-format
@@ -38,10 +54,6 @@ msgstr "Graf ej specificerad. Inte lagd till QuickTree"
 #: quicktree.php
 msgid "No Graph was added to QuickTree as no Graph was specified."
 msgstr "Ingen graf lades till i QuickTree eftersom ingen graf angavs."
-
-#: quicktree.php
-msgid "No Graph was added to QuickTree as you do not have access to the specified Graph."
-msgstr "Ingen graf lades till i QuickTree eftersom du inte har tillgång till den angivna grafen."
 
 #: quicktree.php
 msgid "Click 'Continue' to Add the following Tree."
@@ -82,6 +94,11 @@ msgstr "Klicka på \"Fortsätt\" för att lägga till följande trädgren."
 #: quicktree.php
 msgid "Add to which Graph Tree?"
 msgstr "Lägg till i vilket grafträd?"
+
+#: quicktree.php
+#, php-format
+msgid "QuickTree could not add %d of %d Graphs to the Tree"
+msgstr ""
 
 #: quicktree.php
 msgid "QuickTree has Created Tree and/or Branch and added Graphs"
