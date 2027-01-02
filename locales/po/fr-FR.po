@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: developers@cacti.net\n"
-"POT-Creation-Date: 2026-12-13 18:05-0500\n"
+"POT-Creation-Date: 2026-12-29 19:07-0800\n"
 "PO-Revision-Date: 2022-01-30 20:56-0500\n"
 "Last-Translator: Olivier VOGEL <olivier.vogel@st.com>\n"
 "Language-Team: French <http://translate.cacti.net/projects/cacti/monitor/fr-FR/>\n"
@@ -30,6 +30,16 @@ msgstr "Effacer tous les graphiques"
 
 #: quicktree.php
 #, fuzzy
+msgid "Graph Not Added to QuickTree"
+msgstr "Graphique non ajouté à QuickTree"
+
+#: quicktree.php
+#, fuzzy
+msgid "No Graph was added to QuickTree as you do not have access to the specified Graph."
+msgstr "Aucun graphique n'a été ajouté à QuickTree car aucun graphique n'a été spécifié."
+
+#: quicktree.php
+#, fuzzy
 msgid "Graph Added to QuickTree"
 msgstr "Graphique ajouté à QuickTree"
 
@@ -37,11 +47,6 @@ msgstr "Graphique ajouté à QuickTree"
 #, fuzzy, php-format
 msgid "Graph %s added to QuickTree.  Goto the QuickTree page to move all Graphs to a new or existing Tree."
 msgstr "Graphique %s ajouté à QuickTree. Accédez à la page QuickTree pour déplacer tous les graphiques vers un arbre nouveau ou existant."
-
-#: quicktree.php
-#, fuzzy
-msgid "Graph Not Added to QuickTree"
-msgstr "Graphique non ajouté à QuickTree"
 
 #: quicktree.php
 #, fuzzy, php-format
@@ -56,11 +61,6 @@ msgstr "Graphique non spécifié. Non ajouté à QuickTree"
 #: quicktree.php
 #, fuzzy
 msgid "No Graph was added to QuickTree as no Graph was specified."
-msgstr "Aucun graphique n'a été ajouté à QuickTree car aucun graphique n'a été spécifié."
-
-#: quicktree.php
-#, fuzzy
-msgid "No Graph was added to QuickTree as you do not have access to the specified Graph."
 msgstr "Aucun graphique n'a été ajouté à QuickTree car aucun graphique n'a été spécifié."
 
 #: quicktree.php
@@ -108,6 +108,11 @@ msgstr "Cliquez sur'Continuer' pour accéder à la surveillance en %s sur ce(s) 
 #, fuzzy
 msgid "Add to which Graph Tree?"
 msgstr "Ajouter à quel arbre graphique ?"
+
+#: quicktree.php
+#, php-format
+msgid "QuickTree could not add %d of %d Graphs to the Tree"
+msgstr ""
 
 #: quicktree.php
 #, fuzzy
