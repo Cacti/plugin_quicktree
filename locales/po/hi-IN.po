@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: developers@cacti.net\n"
-"POT-Creation-Date: 2026-12-13 18:05-0500\n"
+"POT-Creation-Date: 2026-12-29 19:07-0800\n"
 "PO-Revision-Date: 2022-01-30 20:57-0500\n"
 "Last-Translator: \n"
 "Language-Team: \n"
@@ -29,6 +29,16 @@ msgstr "सभी ग्राफ़ साफ़ करें"
 
 #: quicktree.php
 #, fuzzy
+msgid "Graph Not Added to QuickTree"
+msgstr "क्विकट्री में ग्राफ नहीं जोड़ा गया"
+
+#: quicktree.php
+#, fuzzy
+msgid "No Graph was added to QuickTree as you do not have access to the specified Graph."
+msgstr "QuickTree में कोई ग्राफ़ नहीं जोड़ा गया क्योंकि कोई ग्राफ़ निर्दिष्ट नहीं किया गया था।"
+
+#: quicktree.php
+#, fuzzy
 msgid "Graph Added to QuickTree"
 msgstr "क्विकट्री में जोड़ा गया ग्राफ"
 
@@ -36,11 +46,6 @@ msgstr "क्विकट्री में जोड़ा गया ग्�
 #, fuzzy, php-format
 msgid "Graph %s added to QuickTree.  Goto the QuickTree page to move all Graphs to a new or existing Tree."
 msgstr "ग्राफ़ %s को QuickTree में जोड़ा गया। सभी ग्राफ़ को एक नए या मौजूदा ट्री में स्थानांतरित करने के लिए QuickTree पृष्ठ पर जाएं।"
-
-#: quicktree.php
-#, fuzzy
-msgid "Graph Not Added to QuickTree"
-msgstr "क्विकट्री में ग्राफ नहीं जोड़ा गया"
 
 #: quicktree.php
 #, fuzzy, php-format
@@ -55,11 +60,6 @@ msgstr "ग्राफ निर्दिष्ट नहीं है। Quick
 #: quicktree.php
 #, fuzzy
 msgid "No Graph was added to QuickTree as no Graph was specified."
-msgstr "QuickTree में कोई ग्राफ़ नहीं जोड़ा गया क्योंकि कोई ग्राफ़ निर्दिष्ट नहीं किया गया था।"
-
-#: quicktree.php
-#, fuzzy
-msgid "No Graph was added to QuickTree as you do not have access to the specified Graph."
 msgstr "QuickTree में कोई ग्राफ़ नहीं जोड़ा गया क्योंकि कोई ग्राफ़ निर्दिष्ट नहीं किया गया था।"
 
 #: quicktree.php
@@ -109,6 +109,11 @@ msgstr "इन डिवाइसों पर %s निगरानी के �
 #, fuzzy
 msgid "Add to which Graph Tree?"
 msgstr "किस ग्राफ ट्री में जोड़ें?"
+
+#: quicktree.php
+#, php-format
+msgid "QuickTree could not add %d of %d Graphs to the Tree"
+msgstr ""
 
 #: quicktree.php
 #, fuzzy
