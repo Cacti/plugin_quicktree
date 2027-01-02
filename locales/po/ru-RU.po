@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: developers@cacti.net\n"
-"POT-Creation-Date: 2026-12-13 18:05-0500\n"
+"POT-Creation-Date: 2026-12-29 19:07-0800\n"
 "PO-Revision-Date: 2022-01-30 21:00-0500\n"
 "Last-Translator: Sergey <sbolshagin@gmail.com>\n"
 "Language-Team: Russian <http://translate.cacti.net/projects/cacti/monitor/ru/>\n"
@@ -30,6 +30,16 @@ msgstr "Очистить все графики"
 
 #: quicktree.php
 #, fuzzy
+msgid "Graph Not Added to QuickTree"
+msgstr "График не добавлен в QuickTree"
+
+#: quicktree.php
+#, fuzzy
+msgid "No Graph was added to QuickTree as you do not have access to the specified Graph."
+msgstr "График не был добавлен в QuickTree, так как график не был указан."
+
+#: quicktree.php
+#, fuzzy
 msgid "Graph Added to QuickTree"
 msgstr "График добавлен в QuickTree"
 
@@ -37,11 +47,6 @@ msgstr "График добавлен в QuickTree"
 #, fuzzy, php-format
 msgid "Graph %s added to QuickTree.  Goto the QuickTree page to move all Graphs to a new or existing Tree."
 msgstr "График %s добавлен в QuickTree. Перейдите на страницу QuickTree, чтобы переместить все графики в новое или существующее дерево."
-
-#: quicktree.php
-#, fuzzy
-msgid "Graph Not Added to QuickTree"
-msgstr "График не добавлен в QuickTree"
 
 #: quicktree.php
 #, fuzzy, php-format
@@ -56,11 +61,6 @@ msgstr "График не указан. Не добавлено в QuickTree"
 #: quicktree.php
 #, fuzzy
 msgid "No Graph was added to QuickTree as no Graph was specified."
-msgstr "График не был добавлен в QuickTree, так как график не был указан."
-
-#: quicktree.php
-#, fuzzy
-msgid "No Graph was added to QuickTree as you do not have access to the specified Graph."
 msgstr "График не был добавлен в QuickTree, так как график не был указан."
 
 #: quicktree.php
@@ -109,6 +109,11 @@ msgstr "Нажмите кнопку \"Продолжить\", чтобы пер�
 #, fuzzy
 msgid "Add to which Graph Tree?"
 msgstr "Добавить к какому дереву графика?"
+
+#: quicktree.php
+#, php-format
+msgid "QuickTree could not add %d of %d Graphs to the Tree"
+msgstr ""
 
 #: quicktree.php
 #, fuzzy
