@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: developers@cacti.net\n"
-"POT-Creation-Date: 2026-12-13 18:05-0500\n"
+"POT-Creation-Date: 2026-12-29 19:07-0800\n"
 "PO-Revision-Date: 2022-01-30 20:55-0500\n"
 "Last-Translator: \n"
 "Language-Team: \n"
@@ -29,6 +29,16 @@ msgstr "Εκκαθάριση όλων των γραφημάτων"
 
 #: quicktree.php
 #, fuzzy
+msgid "Graph Not Added to QuickTree"
+msgstr "Το γράφημα δεν προστέθηκε στο QuickTree"
+
+#: quicktree.php
+#, fuzzy
+msgid "No Graph was added to QuickTree as you do not have access to the specified Graph."
+msgstr "Κανένα Γράφημα δεν προστέθηκε στο QuickTree καθώς δεν καθορίστηκε Γράφημα."
+
+#: quicktree.php
+#, fuzzy
 msgid "Graph Added to QuickTree"
 msgstr "Γράφημα που προστέθηκε στο QuickTree"
 
@@ -36,11 +46,6 @@ msgstr "Γράφημα που προστέθηκε στο QuickTree"
 #, fuzzy, php-format
 msgid "Graph %s added to QuickTree.  Goto the QuickTree page to move all Graphs to a new or existing Tree."
 msgstr "Το γράφημα %s προστέθηκε στο QuickTree. Μεταβείτε στη σελίδα QuickTree για να μετακινήσετε όλα τα Γραφήματα σε μια νέα ή υπάρχουσα Δέντρο."
-
-#: quicktree.php
-#, fuzzy
-msgid "Graph Not Added to QuickTree"
-msgstr "Το γράφημα δεν προστέθηκε στο QuickTree"
 
 #: quicktree.php
 #, fuzzy, php-format
@@ -55,11 +60,6 @@ msgstr "Γράφημα δεν καθορίζεται. Δεν προστέθηκ�
 #: quicktree.php
 #, fuzzy
 msgid "No Graph was added to QuickTree as no Graph was specified."
-msgstr "Κανένα Γράφημα δεν προστέθηκε στο QuickTree καθώς δεν καθορίστηκε Γράφημα."
-
-#: quicktree.php
-#, fuzzy
-msgid "No Graph was added to QuickTree as you do not have access to the specified Graph."
 msgstr "Κανένα Γράφημα δεν προστέθηκε στο QuickTree καθώς δεν καθορίστηκε Γράφημα."
 
 #: quicktree.php
@@ -109,6 +109,11 @@ msgstr "Κάντε κλικ στο κουμπί \"Συνέχεια\" για πα
 #, fuzzy
 msgid "Add to which Graph Tree?"
 msgstr "Προσθήκη σε ποιο δέντρο γραφήματος;"
+
+#: quicktree.php
+#, php-format
+msgid "QuickTree could not add %d of %d Graphs to the Tree"
+msgstr ""
 
 #: quicktree.php
 #, fuzzy
